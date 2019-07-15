@@ -1,4 +1,6 @@
 # Network Search Portal
+## Integrated search engine for biological networks
+
 (TBD: This is a placeholder for future user documents for the Search Portal)
 
 ## Introduction
