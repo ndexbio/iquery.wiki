@@ -6,3 +6,7 @@
 ## Introduction
 
 * Current test instance: http://search-staging.ndexbio.org/
+
+## For developers
+
+[Guideline](Developer-Guideline)
