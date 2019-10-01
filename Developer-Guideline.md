@@ -1,8 +1,7 @@
 # Guideline for everyone working on this code base 
-**(and all JS apps)**
 
 ## Great Guide for Writing Maintainable JS Code:
-The following is a good coding guideline for JS and TypeScript.  This guideline is based on the Java code discussed in this book:
+The following is a good coding guideline for JS and TypeScript.  This guideline is based on the Java code discussed in this book (highly recommended!):
 
 [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
 
@@ -29,3 +28,5 @@ The following is a good coding guideline for JS and TypeScript.  This guideline 
 
 ## Testing
 (TBD)
+
+## Tooling
