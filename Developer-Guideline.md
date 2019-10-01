@@ -1,4 +1,8 @@
-# Guideline for everyone working on this code base
+# Guideline for everyone working on this code base (and all JS apps)
+
+## Great Guide for Writing Maintainable JS code:
+
+* [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
 
 ## Coding Style
 * Always use ESLint to detect potential issues, such as:
