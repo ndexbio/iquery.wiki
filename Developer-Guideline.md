@@ -1,8 +1,14 @@
-# Guideline for everyone working on this code base (and all JS apps)
+# Guideline for everyone working on this code base 
+**(and all JS apps)**
 
-## Great Guide for Writing Maintainable JS code:
+## Great Guide for Writing Maintainable JS Code:
+The following is a good coding guideline for JS and TypeScript.  This guideline is based on the Java code discussed in this book:
 
-* [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+[Clean Code: A Handbook of Agile Software Craftsmanship](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)
+
+* For JavaScript [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+* For TypeScript [clean-code-typescript](https://github.com/labs42io/clean-code-typescript)
+
 
 ## Coding Style
 * Always use ESLint to detect potential issues, such as:
