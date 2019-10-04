@@ -31,18 +31,32 @@ The following is a good coding guideline for JS and TypeScript.  This guideline 
 * Always check console output
   * Once find warnings or errors, fix those immediately
 
-## Testing
+## Automated Testing
+(Still incomplete, will add more details later)
+
 * The basic testing framework for this project is [Jest](https://jestjs.io/en/)
   * Read their documents to write basic Unit tests
 * Keep tests in ```__test__``` folder
 * https://create-react-app.dev/docs/running-tests
+* At this point, it's not required, but better to define [interface](https://www.typescriptlang.org/docs/handbook/interfaces.html) for model data type with TypeScript
 
 ### Unit Testing
-* Models (reducers), actions, API clients and utility modules should have unit tests.  Since it does not have view, it is relatively easy to add some important ones
-
+* Models (reducers), actions, API clients and utility modules should have unit tests.  Since it does not have view, it is relatively easy to add tests independent from other parts
+* Use mock for modules with external dependencies: https://jestjs.io/docs/en/mock-functions
 
 ### Components
-*  
+*  There are several ways to test components, the modules with view.  We can write extensive set of unit tests for all components, but it is a lot of work.
+* For now, we can add several *snapshot tests* to detect unexpected changes to the views
+  * https://jestjs.io/docs/en/snapshot-testing
+
+### Saga testing
+(TBD - still investigating best way to test redux-saga modules)
+
+### Application-level tests
+(TBD)
+
+### CI
+(TBD - Kei will setup a CI job later)
 
 ## Tooling
 * You can choose any IDE/editor, but must use the following
