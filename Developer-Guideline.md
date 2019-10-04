@@ -32,10 +32,21 @@ The following is a good coding guideline for JS and TypeScript.  This guideline 
   * Once find warnings or errors, fix those immediately
 
 ## Testing
-(TBD - Kei is still evaluating some standard tools)
+* The basic testing framework for this project is [Jest](https://jestjs.io/en/)
+  * Read their documents to write basic Unit tests
+* Keep tests in ```__test__``` folder
+* https://create-react-app.dev/docs/running-tests
+
+### Unit Testing
+* Models (reducers), actions, API clients and utility modules should have unit tests.  Since it does not have view, it is relatively easy to add some important ones
+
+
+### Components
+*  
 
 ## Tooling
 * You can choose any IDE/editor, but must use the following
   * [ESLint](https://eslint.org/)
   * [Prettier](https://prettier.io/)
   * [yarn](https://yarnpkg.com/lang/en/)
+  * TypeScript is partially introduced to this app.  Since it is a superset of ES6+, we can update the code base gradually.
