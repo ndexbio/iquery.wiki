@@ -1,4 +1,4 @@
-# Network Integrated Query
+# NDEx Integrated Query
 ## A query engine for biological networks in NDEx
 
 [Current Release](http://search.ndexbio.org/)
