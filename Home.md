@@ -1,5 +1,5 @@
 # NDEx Integrated Query
-## A query engine for biological networks in NDEx
+## Single-Point Access to Multiple Query Engines using Biological Networks in NDEx
 
 [Current Release](http://search.ndexbio.org/)
 
