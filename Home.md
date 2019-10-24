@@ -9,7 +9,7 @@ NDEx Integrated Query uses selected pathway and interactome networks in NDEx to 
 
 In particular, we strongly encourage authors who have included biological networks in their papers to upload those networks to NDEx and to request that we include them in Integrated Query.
 
-Contact us [here](https://home.ndexbio.org/contact-us/) for information on including your work in Integrated Query, including data format and our network publishing process.
+Contact us [here](https://home.ndexbio.org/contact-us/) for information on including your work in Integrated Query, including data formats and our network publishing process.
 
 ## For developers
 
