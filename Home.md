@@ -1,12 +1,16 @@
-# Network Search Portal
-## Integrated search engine for biological networks
+# Network Integrated Query
+## A query engine for biological networks in NDEx
 
-(TBD: This is a placeholder for future user documents for the Search Portal)
+[Current Release](http://search.ndexbio.org/)
 
 ## Introduction
 
-* Current test instance: http://search-staging.ndexbio.org/
+NDEx Integrated Query uses selected pathway and interactome networks in NDEx to power gene set analysis. The networks come from many different sources and new networks will be continuously added. 
+
+In particular, we strongly encourage authors who have included biological networks in their papers to upload those networks to NDEx and to request that we include them in Integrated Query.
+
+Contact us [here](https://home.ndexbio.org/contact-us/) for information on including your work in Integrated Query, including data format and our network publishing process.
 
 ## For developers
 
-[Guideline](Developer-Guideline)
+[Guidelines for developers to contribute to this repo](Developer-Guideline)
